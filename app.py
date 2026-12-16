@@ -25,9 +25,9 @@ def load_data():
 
 @st.cache_resource
 def load_models():
-    return (joblib.load(BASE / "models" / "visit_mode_model.pkl"),
-            joblib.load(BASE / "models" / "rating_model.pkl"),
-            joblib.load(BASE / "models" / "recommender.pkl"))
+    return (joblib.load(BASE / "model" / "visit_mode_model.pkl"),
+            joblib.load(BASE / "model" / "rating_model.pkl"),
+            joblib.load(BASE / "model" / "recommender.pkl"))
 
 
 df = load_data()
