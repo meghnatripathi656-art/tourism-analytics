@@ -1,0 +1,10 @@
+Loaded: Transaction (52930, 7), User (33530, 5), City (9143, 3), Item (30, 5)
+Duplicate transactions: 0, duplicate TransactionId: 0
+Missing values in Transaction: 0
+Ratings outside 1-5: 0; months outside 1-12: 0
+Visit modes present: {'Couples': 21620, 'Family': 15217, 'Friends': 10945, 'Solo': 4525, 'Business': 623}
+Cities with placeholder/missing name set to 'Unknown': 9
+Users with missing CityId filled with 0 (unknown): 4
+Rows where RegionId disagreed with Country (corrected): 1; ContinentId disagreed with Region (corrected): 1
+Attraction types: 17; attractions: 30
+Merged dataset: (52930, 23); missing after merge: 0

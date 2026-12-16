@@ -1,0 +1,96 @@
+Chi-square Continent vs VisitMode: chi2=2697.2, dof=16, p=0
+
+Chi-square AttractionType vs VisitMode: chi2=5978.5, dof=64, p=0
+
+Mean rating 4.16; share of 4-5 star ratings 79.2%; share of 1-2 star 6.2%
+
+Visit mode share %:
+VisitModeName
+Couples     40.8
+Family      28.7
+Friends     20.7
+Solo         8.5
+Business     1.2
+
+Top continents (users %):
+Continent
+Australia & Oceania    29.3
+Asia                   29.3
+Europe                 24.6
+America                15.0
+Africa                  1.8
+
+Top 5 countries:
+Country
+Australia         8848
+United Kingdom    4062
+United States     3799
+Indonesia         2889
+Singapore         1815
+
+Highest-rated attractions (100+ visits):
+                                    count  mean
+Attraction                                     
+Waterbom Bali                        6429  4.65
+Bromo Tengger Semeru National Park    381  4.61
+Jomblang Cave                         135  4.50
+Nusa Dua Beach                       2104  4.28
+Sacred Monkey Forest Sanctuary      13198  4.27
+
+Lowest-rated attractions (100+ visits):
+                          count  mean
+Attraction                           
+Kuta Beach - Bali          2765  3.42
+Yogyakarta Palace           798  3.54
+Seminyak Beach             2914  3.80
+Water Castle (Tamansari)    373  3.82
+Kalibiru National Park      130  3.85
+
+Peak months:
+VisitMonth
+8    5026
+9    4917
+7    4861
+
+Visits by year:
+VisitYear
+2013     2983
+2014     4808
+2015     8687
+2016    12823
+2017     9444
+2018     7461
+2019     5913
+2020      529
+2021       35
+2022      247
+
+Mode share by attraction type (%):
+VisitModeName                   Business  Couples  Family  Friends  Solo
+AttractionType                                                          
+Ancient Ruins                        2.0     35.0    27.0     20.0  15.0
+Ballets                              4.0     31.0    21.0     29.0  15.0
+Beaches                              1.0     45.0    27.0     18.0   9.0
+Caverns & Caves                      4.0     28.0    13.0     42.0  13.0
+Flea & Street Markets                4.0     31.0    23.0     23.0  18.0
+Historic Sites                       2.0     35.0    21.0     28.0  14.0
+History Museums                      4.0     25.0    25.0     33.0  13.0
+National Parks                       4.0     17.0    28.0     40.0  11.0
+Nature & Wildlife Areas              0.0     48.0    24.0     19.0   9.0
+Neighborhoods                        2.0     27.0    14.0     30.0  27.0
+Points of Interest & Landmarks       1.0     46.0    21.0     22.0  10.0
+Religious Sites                      1.0     45.0    25.0     22.0   7.0
+Spas                                 0.0     29.0     7.0     21.0  43.0
+Speciality Museums                   3.0     16.0    29.0     42.0  10.0
+Volcanos                             4.0     22.0    27.0     35.0  12.0
+Water Parks                          0.0     21.0    61.0     16.0   2.0
+Waterfalls                           1.0     48.0    23.0     22.0   7.0
+
+Mode share by continent (%):
+VisitModeName        Business  Couples  Family  Friends  Solo
+Continent                                                    
+Africa                    0.0     49.0    22.0     21.0   7.0
+America                   1.0     43.0    19.0     23.0  13.0
+Asia                      2.0     33.0    31.0     24.0  10.0
+Australia & Oceania       0.0     37.0    39.0     18.0   5.0
+Europe                    1.0     51.0    21.0     19.0   8.0

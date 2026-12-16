@@ -1,0 +1,32 @@
+[
+  {
+    "Model":"Popularity (item-mean rating baseline)",
+    "RMSE":0.8974,
+    "HitRate@5":0.6017,
+    "MAP@5":0.4355
+  },
+  {
+    "Model":"CF (rating-based)",
+    "RMSE":1.0944,
+    "HitRate@5":0.2147,
+    "MAP@5":0.0962
+  },
+  {
+    "Model":"CF (co-visit)",
+    "RMSE":null,
+    "HitRate@5":0.7524,
+    "MAP@5":0.4418
+  },
+  {
+    "Model":"Content-based",
+    "RMSE":null,
+    "HitRate@5":0.555,
+    "MAP@5":0.2348
+  },
+  {
+    "Model":"Hybrid",
+    "RMSE":null,
+    "HitRate@5":0.7954,
+    "MAP@5":0.5094
+  }
+]

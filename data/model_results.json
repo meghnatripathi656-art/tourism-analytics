@@ -1,0 +1,139 @@
+{
+  "regression": [
+    {
+      "Model": "Baseline (mean rating)",
+      "R2": -0.0,
+      "MSE": 0.9104,
+      "RMSE": 0.9541,
+      "MAE": 0.7539
+    },
+    {
+      "Model": "Ridge Regression",
+      "R2": 0.0929,
+      "MSE": 0.8258,
+      "RMSE": 0.9087,
+      "MAE": 0.7174
+    },
+    {
+      "Model": "Random Forest",
+      "R2": 0.096,
+      "MSE": 0.8229,
+      "RMSE": 0.9072,
+      "MAE": 0.7153
+    },
+    {
+      "Model": "XGBoost",
+      "R2": 0.1125,
+      "MSE": 0.808,
+      "RMSE": 0.8989,
+      "MAE": 0.7085
+    },
+    {
+      "Model": "LightGBM",
+      "R2": 0.116,
+      "MSE": 0.8048,
+      "RMSE": 0.8971,
+      "MAE": 0.708
+    }
+  ],
+  "best_regressor": "LightGBM",
+  "classification": [
+    {
+      "Model": "Baseline (majority class)",
+      "Accuracy": 0.4182,
+      "Precision (weighted)": 0.1749,
+      "Recall (weighted)": 0.4182,
+      "F1 (weighted)": 0.2466,
+      "F1 (macro)": 0.1179
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.4678,
+      "Precision (weighted)": 0.4148,
+      "Recall (weighted)": 0.4678,
+      "F1 (weighted)": 0.4067,
+      "F1 (macro)": 0.2432
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.4691,
+      "Precision (weighted)": 0.4144,
+      "Recall (weighted)": 0.4691,
+      "F1 (weighted)": 0.4147,
+      "F1 (macro)": 0.2526
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.4703,
+      "Precision (weighted)": 0.4105,
+      "Recall (weighted)": 0.4703,
+      "F1 (weighted)": 0.4114,
+      "F1 (macro)": 0.2469
+    },
+    {
+      "Model": "LightGBM",
+      "Accuracy": 0.4714,
+      "Precision (weighted)": 0.4134,
+      "Recall (weighted)": 0.4714,
+      "F1 (weighted)": 0.4157,
+      "F1 (macro)": 0.2536
+    },
+    {
+      "Model": "Random Forest (balanced)",
+      "Accuracy": 0.3575,
+      "Precision (weighted)": 0.4214,
+      "Recall (weighted)": 0.3575,
+      "F1 (weighted)": 0.3812,
+      "F1 (macro)": 0.2761
+    },
+    {
+      "Model": "XGBoost (balanced)",
+      "Accuracy": 0.3472,
+      "Precision (weighted)": 0.4202,
+      "Recall (weighted)": 0.3472,
+      "F1 (weighted)": 0.3735,
+      "F1 (macro)": 0.2685
+    },
+    {
+      "Model": "LightGBM (balanced)",
+      "Accuracy": 0.3548,
+      "Precision (weighted)": 0.4259,
+      "Recall (weighted)": 0.3548,
+      "F1 (weighted)": 0.3787,
+      "F1 (macro)": 0.2728
+    }
+  ],
+  "best_classifier": "LightGBM",
+  "classification_report_best": {
+    "Business": {
+      "precision": 0.07142857142857142,
+      "recall": 0.007042253521126761,
+      "f1-score": 0.01282051282051282,
+      "support": 142.0
+    },
+    "Couples": {
+      "precision": 0.49515405757268915,
+      "recall": 0.7781313934985223,
+      "f1-score": 0.6051980198019802,
+      "support": 4399.0
+    },
+    "Family": {
+      "precision": 0.47155688622754494,
+      "recall": 0.43553404770134807,
+      "f1-score": 0.4528301886792453,
+      "support": 2893.0
+    },
+    "Friends": {
+      "precision": 0.3136094674556213,
+      "recall": 0.12360074626865672,
+      "f1-score": 0.17731682837069254,
+      "support": 2144.0
+    },
+    "Solo": {
+      "precision": 0.13157894736842105,
+      "recall": 0.010615711252653927,
+      "f1-score": 0.019646365422396856,
+      "support": 942.0
+    }
+  }
+}
